@@ -84,7 +84,6 @@
       transition: background 0.35s ease;
     }
 
-    /* Classic Roblox Brick Studs Texture */
     .stud-pattern {
       background-color: var(--stud-bg);
       background-image:
@@ -94,7 +93,6 @@
       background-position: 0 0, 2px 2px;
     }
 
-    /* Windows Vista Aero Glass Window */
     .vista-window {
       background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(235, 245, 255, 0.93) 100%);
       border: 2px solid var(--win-border);
@@ -105,7 +103,6 @@
       overflow: hidden;
     }
 
-    /* Glossy Vista Titlebar */
     .vista-titlebar {
       background: linear-gradient(
         180deg,
@@ -150,7 +147,6 @@
       background: linear-gradient(180deg, #ff9999 0%, #e04343 49%, #b51919 52%, #d93636 100%);
     }
 
-    /* 2000s / Vista Glossy Gel Buttons */
     .glossy-btn {
       background: linear-gradient(180deg, #ffffff 0%, #dbeeff 48%, #b3d8ff 51%, #d6ebff 100%);
       border: 1px solid #4d88c4;
@@ -200,7 +196,6 @@
       text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75);
     }
 
-    /* Classic 2007 Roblox Folder Tabs */
     .retro-tab {
       background: linear-gradient(180deg, var(--tab-top) 0%, var(--tab-mid) 50%, var(--tab-bot) 100%);
       border: 1px solid rgba(0, 25, 60, 0.75);
@@ -226,7 +221,6 @@
       top: 1px;
     }
 
-    /* Classic vBulletin / 2007 Forum Table */
     .forum-table {
       width: 100%;
       border-collapse: collapse;
@@ -252,7 +246,6 @@
       background-color: #e6f1fc;
     }
 
-    /* 2000s Inset Inputs */
     .retro-input {
       border: 2px inset #7ba3cc;
       background: #ffffff;
@@ -268,7 +261,6 @@
       box-shadow: 0 0 6px rgba(45, 140, 240, 0.6);
     }
 
-    /* 2000s Scrolling Marquee */
     .marquee-box {
       background: #061b36;
       color: #7ee8ff;
@@ -293,7 +285,6 @@
       100% { transform: translateX(-100%); }
     }
 
-    /* AOL / Vista Mail Toast Popup */
     @keyframes popIn {
       0% { transform: translateY(30px) scale(0.9); opacity: 0; }
       100% { transform: translateY(0) scale(1); opacity: 1; }
@@ -302,7 +293,6 @@
       animation: popIn 0.28s cubic-bezier(0.18, 0.89, 0.32, 1.28);
     }
 
-    /* Blinking 2000s Badge */
     @keyframes retroBlink {
       0%, 49% { opacity: 1; }
       50%, 100% { opacity: 0.35; }
@@ -311,7 +301,6 @@
       animation: retroBlink 1.2s infinite;
     }
 
-    /* Floating Noob Helper Buddy */
     @keyframes floatBuddy {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-5px); }
@@ -320,7 +309,6 @@
       animation: floatBuddy 2.8s ease-in-out infinite;
     }
 
-    /* Game Canvas */
     #chaosCanvas {
       display: block;
       width: 100%;
@@ -335,10 +323,9 @@
 </head>
 <body class="p-2 sm:p-4">
 
-  <!-- Main Portal Container -->
   <div class="max-w-5xl mx-auto space-y-3 pb-16">
 
-    <!-- ==================== TOP VISTA WINDOW: AUTH, AUDIO, THEME & MAIL ==================== -->
+    <!-- ==================== TOP VISTA WINDOW ==================== -->
     <div class="vista-window">
       <div class="vista-titlebar">
         <div class="flex items-center gap-2 flex-wrap">
@@ -347,11 +334,10 @@
           <span class="hidden md:inline-block bg-black/30 px-2 py-0.5 rounded text-[11px] font-mono text-sky-200" id="vistaClock">12:00 PM</span>
         </div>
         <div class="flex items-center gap-2">
-          <!-- Theme Switcher -->
           <div class="hidden sm:flex items-center gap-1 text-[11px]">
-            <button onclick="setPortalTheme('vista')" class="px-1.5 py-0.5 rounded bg-sky-500 border border-white text-white hover:brightness-110" title="Windows Vista Aero Theme">Vista</button>
-            <button onclick="setPortalTheme('brick')" class="px-1.5 py-0.5 rounded bg-red-600 border border-white text-white hover:brightness-110" title="2007 Brick Red Theme">2007 Red</button>
-            <button onclick="setPortalTheme('matrix')" class="px-1.5 py-0.5 rounded bg-emerald-700 border border-white text-white hover:brightness-110" title="Hacker Matrix Theme">Matrix</button>
+            <button type="button" onclick="setPortalTheme('vista')" class="px-1.5 py-0.5 rounded bg-sky-500 border border-white text-white hover:brightness-110" title="Windows Vista Aero Theme">Vista</button>
+            <button type="button" onclick="setPortalTheme('brick')" class="px-1.5 py-0.5 rounded bg-red-600 border border-white text-white hover:brightness-110" title="2007 Brick Red Theme">2007 Red</button>
+            <button type="button" onclick="setPortalTheme('matrix')" class="px-1.5 py-0.5 rounded bg-emerald-700 border border-white text-white hover:brightness-110" title="Hacker Matrix Theme">Matrix</button>
           </div>
           <div class="vista-win-controls">
             <span class="vista-win-btn" onclick="sfx.click()" title="Minimize">_</span>
@@ -361,41 +347,32 @@
         </div>
       </div>
 
-      <!-- Instant Nickname Login Bar + BloxBux + Mail Inbox + Custom Sound Controls -->
       <div class="p-2.5 bg-gradient-to-r from-blue-50 via-sky-100 to-blue-50 border-b border-blue-300 flex flex-wrap items-center justify-between gap-2 text-xs">
-        <!-- Instant No-Email Login Area -->
         <div id="authArea" class="flex flex-wrap items-center gap-2"></div>
 
-        <!-- Currency, Sound Toggle & Mail Inbox -->
         <div class="flex flex-wrap items-center gap-1.5">
-          <!-- BloxBux Wallet -->
-          <button onclick="switchTab('shop')" class="glossy-btn glossy-btn-gold" title="Spend your BloxBux in the Retro Hat Shop!">
+          <button type="button" onclick="switchTab('shop')" class="glossy-btn glossy-btn-gold" title="Spend your BloxBux in the Retro Hat Shop!">
             <span>🟨 BloxBux:</span>
             <strong id="bloxBuxDisplay">100</strong>
           </button>
 
-          <!-- Mute / Unmute Synth Audio -->
-          <button id="soundToggleBtn" onclick="toggleMute()" class="glossy-btn" title="Toggle Retro Synth Audio">
+          <button type="button" id="soundToggleBtn" onclick="toggleMute()" class="glossy-btn" title="Toggle Retro Synth Audio">
             <span>🔊 SFX: ON</span>
           </button>
 
-          <!-- Mail Inbox Button -->
-          <button onclick="openInboxModal()" class="glossy-btn relative" title="Open Builder'sCore Mail Inbox">
+          <button type="button" onclick="openInboxModal()" class="glossy-btn relative" title="Open Builder'sCore Mail Inbox">
             <span>📬 Inbox</span>
             <span id="unreadBadge" class="bg-red-600 text-white font-bold px-1.5 py-0.5 rounded-full text-[11px] border border-white shadow">1</span>
           </button>
 
-          <!-- Guaranteed Custom "You've Got Mail!" Jingle Test -->
-          <button onclick="triggerTestNotification()" class="glossy-btn glossy-btn-green" title="Play our custom-synthesized 'You've Got Mail!' jingle!">
+          <button type="button" onclick="triggerTestNotification()" class="glossy-btn glossy-btn-green" title="Play our custom-synthesized 'You've Got Mail!' jingle!">
             <span>🔔 Test Mail Chime!</span>
           </button>
         </div>
       </div>
 
-      <!-- HEADER BANNER & CUSTOM STUDDED LOGO -->
       <div class="stud-pattern p-4 sm:p-5 text-white relative overflow-hidden">
         <div class="flex flex-col md:flex-row items-center justify-between gap-4 relative z-10">
-          <!-- Custom SVG Logo for Builder'sCore.Com -->
           <div class="flex items-center gap-3 sm:gap-4">
             <svg width="72" height="72" viewBox="0 0 80 80" class="shrink-0 drop-shadow-[0_4px_6px_rgba(0,0,0,0.65)] cursor-pointer hover:scale-105 transition-transform" onclick="sfx.chime(); unlockAchievement('logo_clicker')" aria-label="Builder'sCore.Com Logo">
               <defs>
@@ -415,19 +392,14 @@
                   <stop offset="100%" stop-color="#a87e00"/>
                 </linearGradient>
               </defs>
-              <!-- Vista Glass Shield -->
               <rect x="4" y="4" width="72" height="72" rx="14" fill="rgba(255,255,255,0.22)" stroke="#ffffff" stroke-width="2.5"/>
-              <!-- Bottom Blue Studded Brick -->
               <rect x="14" y="44" width="52" height="20" rx="3" fill="url(#brickBlue)" stroke="#001f4d" stroke-width="2"/>
               <rect x="20" y="39" width="12" height="5" rx="1.5" fill="url(#brickBlue)" stroke="#001f4d" stroke-width="1.5"/>
               <rect x="48" y="39" width="12" height="5" rx="1.5" fill="url(#brickBlue)" stroke="#001f4d" stroke-width="1.5"/>
-              <!-- Middle Red Studded Brick -->
               <rect x="18" y="25" width="44" height="18" rx="3" fill="url(#brickRed)" stroke="#590000" stroke-width="2"/>
               <rect x="24" y="20" width="10" height="5" rx="1.5" fill="url(#brickRed)" stroke="#590000" stroke-width="1.5"/>
               <rect x="46" y="20" width="10" height="5" rx="1.5" fill="url(#brickRed)" stroke="#590000" stroke-width="1.5"/>
-              <!-- Golden Core Diamond -->
               <polygon points="40,7 52,18 40,29 28,18" fill="url(#brickYellow)" stroke="#664d00" stroke-width="2"/>
-              <!-- Vista Gloss Reflection -->
               <path d="M8,16 Q40,28 72,16 L72,10 Q40,20 8,10 Z" fill="rgba(255,255,255,0.38)"/>
             </svg>
 
@@ -441,14 +413,13 @@
                 </span>
               </div>
               <p class="text-xs sm:text-sm text-sky-100 mt-1 drop-shadow">
-                Build. Script. Survive the Chaos! Official Dev Team Portal & Retro Bloxxer Community.
+                Build. Script. Survive the Chaos! Official Dev Team Portal &amp; Retro Bloxxer Community.
               </p>
             </div>
           </div>
 
-          <!-- Big Play Chaos Dodge CTA Button -->
           <div class="flex flex-col items-center sm:items-end gap-1.5">
-            <button onclick="switchTab('game')" class="glossy-btn glossy-btn-green text-sm sm:text-base px-5 py-2.5 shadow-lg">
+            <button type="button" onclick="switchTab('game')" class="glossy-btn glossy-btn-green text-sm sm:text-base px-5 py-2.5 shadow-lg">
               <span>🎮 PLAY: CHAOS DODGE!</span>
             </button>
             <div class="text-[11px] text-sky-200 flex items-center gap-2">
@@ -459,39 +430,34 @@
           </div>
         </div>
 
-        <!-- Classic 2000s News Ticker Marquee -->
         <div class="marquee-box mt-3">
           <div class="marquee-text">
-            ★ WELCOME TO BUILDER'SCORE.COM! ★ Instant 1-Click Registration — NO Email Required, just type your Nickname! ★ Play CHAOS DODGE! and dodge falling Kill-Bricks, Spinning Swords & Lasers! ★ Inspired by John Shedletsky (Telamon) & Classic 2007 Roblox! ★ Earn BloxBux on the Forum & Game to unlock Domino Crown & Telamon Hair in the Hat Shop! ★
+            ★ WELCOME TO BUILDER'SCORE.COM! ★ Instant 1-Click Registration — NO Email Required, just type your Nickname! ★ Play CHAOS DODGE! and dodge falling Kill-Bricks, Spinning Swords &amp; Lasers! ★ Inspired by John Shedletsky (Telamon) &amp; Classic 2007 Roblox! ★ Earn BloxBux on the Forum &amp; Game to unlock Domino Crown &amp; Telamon Hair in the Hat Shop! ★
           </div>
         </div>
       </div>
 
-      <!-- RETRO NAVIGATION TABS -->
       <div class="bg-[#103c73] px-3 pt-2 flex flex-wrap gap-1.5 border-t border-blue-400">
-        <button id="tab-home" onclick="switchTab('home')" class="retro-tab active">🏠 Home & Team</button>
-        <button id="tab-forum" onclick="switchTab('forum')" class="retro-tab">💬 Community Forum</button>
-        <button id="tab-game" onclick="switchTab('game')" class="retro-tab">🔥 Chaos Dodge!</button>
-        <button id="tab-shop" onclick="switchTab('shop')" class="retro-tab">👑 BloxBux Shop & Badges</button>
-        <button id="tab-socials" onclick="switchTab('socials')" class="retro-tab">🌐 Official Socials</button>
+        <button type="button" id="tab-home" onclick="switchTab('home')" class="retro-tab active">🏠 Home &amp; Team</button>
+        <button type="button" id="tab-forum" onclick="switchTab('forum')" class="retro-tab">💬 Community Forum</button>
+        <button type="button" id="tab-game" onclick="switchTab('game')" class="retro-tab">🔥 Chaos Dodge!</button>
+        <button type="button" id="tab-shop" onclick="switchTab('shop')" class="retro-tab">👑 BloxBux Shop &amp; Badges</button>
+        <button type="button" id="tab-socials" onclick="switchTab('socials')" class="retro-tab">🌐 Official Socials</button>
       </div>
     </div>
 
     <!-- ==================== TAB 1: HOME, TEAM & JOHN SHEDLETSKY TRIBUTE ==================== -->
     <div id="section-home" class="space-y-3">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-        
-        <!-- Left 2 Columns: Team Story & John Shedletsky Tribute -->
         <div class="md:col-span-2 space-y-3">
-          <!-- About Builder'sCore Team -->
           <div class="vista-window">
             <div class="vista-titlebar">
-              <span>🧱 Welcome to Builder'sCore.Com — Our Story & Mission</span>
+              <span>🧱 Welcome to Builder'sCore.Com — Our Story &amp; Mission</span>
               <span class="text-[11px] font-normal text-sky-100">v2.07 Aero Build</span>
             </div>
             <div class="p-4 text-xs sm:text-sm space-y-2.5 leading-relaxed">
               <p>
-                Hey Bloxxers & Builders! <strong>Builder'sCore.Com</strong> is an independent game dev team, retro hangout, and community forum built with the pure spirit of mid-2000s internet gaming—where blocky physics, wild obstacle courses, and hand-crafted code ruled the web!
+                Hey Bloxxers &amp; Builders! <strong>Builder'sCore.Com</strong> is an independent game dev team, retro hangout, and community forum built with the pure spirit of mid-2000s internet gaming—where blocky physics, wild obstacle courses, and hand-crafted code ruled the web!
               </p>
               <p>
                 Our flagship project, <strong>Don't Touch the Physics!</strong>, and our web arcade <strong>Chaos Dodge!</strong> are built around one golden rule: <em>expect total chaos, master your reflexes, and build things with your own two hands!</em>
@@ -501,19 +467,17 @@
                   <div class="font-bold text-blue-950">🚀 Ready to test your survival skills?</div>
                   <div class="text-xs text-blue-800">Launch <strong>Chaos Dodge!</strong> right now in your browser—no downloads needed!</div>
                 </div>
-                <button onclick="switchTab('game')" class="glossy-btn glossy-btn-green">Launch Chaos Dodge ▶</button>
+                <button type="button" onclick="switchTab('game')" class="glossy-btn glossy-btn-green">Launch Chaos Dodge ▶</button>
               </div>
             </div>
           </div>
 
-          <!-- Inspiration Card: John Shedletsky (Telamon) -->
           <div class="vista-window">
             <div class="vista-titlebar">
               <span>⭐ Our Greatest Inspiration — John Shedletsky (Telamon)</span>
               <span class="bg-yellow-400 text-blue-950 text-[10px] px-1.5 py-0.5 rounded font-bold">LEGEND</span>
             </div>
             <div class="p-4 flex flex-col sm:flex-row gap-4 items-center sm:items-start">
-              <!-- Portrait Frame using Exact Requested URL -->
               <div class="shrink-0 bg-gradient-to-b from-white to-blue-100 p-2 border-2 border-blue-400 rounded-lg shadow-md text-center w-48">
                 <img
                   src="https://www.giantbomb.com/a/uploads/scale_super/10/107275/1497960-pic.php.jpg"
@@ -522,7 +486,7 @@
                   onerror="this.onerror=null; this.src='https://placehold.co/240x240/1b65b8/ffffff?text=John+Shedletsky+(Telamon)';"
                 />
                 <div class="mt-1.5 text-[11px] font-bold text-blue-950">John Shedletsky (Telamon)</div>
-                <div class="text-[10px] text-slate-600">Creative Director & Software Engineer</div>
+                <div class="text-[10px] text-slate-600">Creative Director &amp; Software Engineer</div>
               </div>
 
               <div class="text-xs sm:text-sm space-y-2.5 leading-relaxed">
@@ -542,16 +506,13 @@
             </div>
           </div>
 
-          <!-- Quick Retro Guestbook / Shoutbox -->
           <div class="vista-window">
             <div class="vista-titlebar">
               <span>📢 Live 2007 Shoutbox — Leave a Quick Wall Graffiti!</span>
               <span class="text-[11px]">Instant Post</span>
             </div>
             <div class="p-3 space-y-2 text-xs">
-              <div id="shoutboxFeed" class="bg-slate-900 text-lime-300 font-mono p-2.5 rounded border border-blue-500 max-h-32 overflow-y-auto space-y-1">
-                <!-- Populated by JS -->
-              </div>
+              <div id="shoutboxFeed" class="bg-slate-900 text-lime-300 font-mono p-2.5 rounded border border-blue-500 max-h-32 overflow-y-auto space-y-1"></div>
               <form onsubmit="postShout(event)" class="flex gap-1.5">
                 <input id="shoutInput" type="text" maxlength="90" placeholder="Type a quick shoutout (e.g. 'SFOTH 1v1 me!!' or 'Builder'sCore rules!')..." class="retro-input flex-1" />
                 <button type="submit" class="glossy-btn glossy-btn-green">Shout! (+5 🟨)</button>
@@ -560,9 +521,7 @@
           </div>
         </div>
 
-        <!-- Right Column: Team Roster, Social Links & Retro Stats -->
         <div class="space-y-3">
-          <!-- Team Roster -->
           <div class="vista-window">
             <div class="vista-titlebar">
               <span>🛡️ Builder'sCore Dev Roster</span>
@@ -572,23 +531,22 @@
                 <div class="w-9 h-9 rounded bg-red-600 border-2 border-yellow-300 flex items-center justify-center text-white font-bold shadow">D</div>
                 <div>
                   <div class="font-bold text-blue-950">Danya_73 <span class="text-[10px] bg-red-600 text-white px-1 rounded">FOUNDER</span></div>
-                  <div class="text-[11px] text-slate-600">Creator, Lead Designer & Coder</div>
+                  <div class="text-[11px] text-slate-600">Creator, Lead Designer &amp; Coder</div>
                 </div>
               </div>
               <div class="p-2 rounded bg-blue-50 border border-blue-200 flex items-center gap-2.5">
                 <div class="w-9 h-9 rounded bg-blue-600 border-2 border-sky-200 flex items-center justify-center text-white font-bold shadow">BC</div>
                 <div>
                   <div class="font-bold text-blue-950">Builder'sCore Crew</div>
-                  <div class="text-[11px] text-slate-600">Chaos Testers, Builders & Forum Mods</div>
+                  <div class="text-[11px] text-slate-600">Chaos Testers, Builders &amp; Forum Mods</div>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Official Social Media Links -->
           <div class="vista-window">
             <div class="vista-titlebar">
-              <span>📡 Official Links & Channels</span>
+              <span>📡 Official Links &amp; Channels</span>
             </div>
             <div class="p-3 space-y-2 text-xs">
               <a href="https://www.youtube.com/@Danya_73-67" target="_blank" rel="noopener noreferrer" onclick="sfx.click()" class="glossy-btn w-full justify-start">
@@ -610,10 +568,9 @@
             </div>
           </div>
 
-          <!-- Classic 2000s Hit Counter & Mood Status -->
           <div class="vista-window">
             <div class="vista-titlebar">
-              <span>📊 Portal Stats & MSN Mood</span>
+              <span>📊 Portal Stats &amp; MSN Mood</span>
             </div>
             <div class="p-3 text-xs space-y-2 bg-slate-50">
               <div class="flex justify-between items-center">
@@ -645,44 +602,41 @@
       </div>
     </div>
 
-    <!-- ==================== TAB 2: COMMUNITY FORUM (ENGLISH + MEDIA + SUPABASE LIVE) ==================== -->
+    <!-- ==================== TAB 2: COMMUNITY FORUM (WITH LIVE REPLIES) ==================== -->
     <div id="section-forum" class="hidden space-y-3">
       <div class="vista-window">
         <div class="vista-titlebar">
-          <span>💬 Builder'sCore.Com Forums — Board: «General Bloxxer Chat, GIFs, Memes & Game Clips»</span>
-          <span class="text-[11px]" id="forumLiveStatus">● Supabase Live</span>
+          <span>💬 Builder'sCore.Com Forums — Board: «General Bloxxer Chat, GIFs, Memes &amp; Game Clips»</span>
+          <span class="text-[11px]">vBulletin Style 2007</span>
         </div>
 
         <div class="p-3 bg-blue-50 border-b border-blue-300 flex flex-wrap items-center justify-between gap-2 text-xs">
           <div>
-            Post freely! Supports <strong>2000s emoticons, animated GIF stickers, photos, and videos</strong> (via URL or file upload). Earn <strong>+15 BloxBux 🟨</strong> per post!
+            Chat, post threads, and reply directly to players! Supports <strong>2000s emoticons, GIFs, photos, and videos</strong>. Earn <strong>+15 BloxBux 🟨</strong> per post or <strong>+5 BloxBux 🟨</strong> per reply!
           </div>
           <div class="text-blue-900 font-bold" id="forumPostingAs"></div>
         </div>
 
-        <!-- Forum Posts Table -->
         <div class="overflow-x-auto">
           <table class="forum-table">
             <thead>
               <tr>
                 <th class="w-40 sm:w-48">Builder</th>
-                <th>Message & Attachments</th>
+                <th>Message, Replies &amp; Attachments</th>
               </tr>
             </thead>
             <tbody id="forumPostsBody"></tbody>
           </table>
         </div>
 
-        <!-- New Forum Post Composer -->
         <div class="p-4 bg-gradient-to-b from-sky-100 to-blue-100 border-t-2 border-blue-400 space-y-3">
           <div class="font-bold text-sm text-blue-950 flex flex-wrap items-center justify-between gap-2">
-            <span>✍️ Post a New Reply to the Forum</span>
+            <span>✍️ Start a New Forum Thread</span>
             <span class="text-[11px] font-normal text-slate-600">No email needed — enter your Nickname in the top bar!</span>
           </div>
 
           <textarea id="forumText" rows="3" class="retro-input w-full" placeholder="Write something epic for the Builder'sCore community... Example: Just survived 35 seconds in Chaos Dodge! XD"></textarea>
 
-          <!-- 2000s Emoticons & Built-in Animated Retro GIF Stickers -->
           <div class="bg-white/95 p-2.5 rounded border border-blue-300 space-y-2">
             <div class="flex flex-wrap items-center gap-1.5 text-xs">
               <span class="font-bold text-blue-900 mr-1">2000s Emoticons:</span>
@@ -699,7 +653,6 @@
               <button type="button" onclick="insertSmiley('🏆')" class="glossy-btn py-0.5 px-2">🏆</button>
             </div>
 
-            <!-- Built-in Reliable Animated GIFs -->
             <div class="flex flex-wrap items-center gap-1.5 text-xs pt-1.5 border-t border-slate-200">
               <span class="font-bold text-purple-900 mr-1">Quick Retro GIFs:</span>
               <button type="button" onclick="selectPresetGif('https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif', 'Victory Dance!')" class="glossy-btn py-0.5 px-2">🎉 Victory Party</button>
@@ -709,20 +662,18 @@
             </div>
           </div>
 
-          <!-- Attach Custom GIF / Photo / Video via URL or File -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
             <div class="bg-white/95 p-2.5 rounded border border-blue-300 space-y-1.5">
-              <label class="font-bold text-blue-950 block">🔗 Paste GIF / Image / Video (.mp4) URL:</label>
+              <label for="mediaUrlInput" class="font-bold text-blue-950 block">🔗 Paste GIF / Image / Video (.mp4) URL:</label>
               <input id="mediaUrlInput" type="url" class="retro-input w-full" placeholder="https://... (.gif, .jpg, .png, .mp4)" oninput="previewMediaUrl()" />
             </div>
 
             <div class="bg-white/95 p-2.5 rounded border border-blue-300 space-y-1.5">
-              <label class="font-bold text-blue-950 block">📁 Or Upload Photo / GIF / Video from Device:</label>
+              <label for="mediaFileInput" class="font-bold text-blue-950 block">📁 Or Upload Photo / GIF / Video from Device:</label>
               <input id="mediaFileInput" type="file" accept="image/*,video/*" class="text-xs w-full" onchange="handleLocalMediaUpload(event)" />
             </div>
           </div>
 
-          <!-- Media Preview -->
           <div id="mediaPreviewBox" class="hidden bg-white p-2.5 rounded border-2 border-dashed border-blue-400 text-xs">
             <div class="flex items-center justify-between mb-1.5">
               <span class="font-bold text-green-700">📎 Attached Media Preview:</span>
@@ -733,7 +684,7 @@
 
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span id="forumErrorMsg" class="text-red-700 font-bold text-xs"></span>
-            <button id="forumSubmitBtn" type="button" onclick="submitForumPost()" class="glossy-btn glossy-btn-green text-sm px-5 py-2">
+            <button type="button" onclick="submitForumPost()" class="glossy-btn glossy-btn-green text-sm px-5 py-2">
               📨 Post to Forum (+15 🟨)
             </button>
           </div>
@@ -750,7 +701,6 @@
         </div>
 
         <div class="p-3 sm:p-4 space-y-3">
-          <!-- External HUD & Controls -->
           <div class="flex flex-wrap items-center justify-between gap-2 bg-slate-900 text-white p-2.5 rounded-lg border border-blue-500 text-xs">
             <div class="flex flex-wrap items-center gap-3 sm:gap-5">
               <div>⏱️ Survival: <strong id="hudTime" class="text-yellow-300 text-sm">0.0</strong>s</div>
@@ -760,16 +710,14 @@
             </div>
 
             <div class="flex items-center gap-2">
-              <button onclick="triggerDash()" class="glossy-btn glossy-btn-gold py-1 px-2.5" title="Press SPACE for Speed Dash!">⚡ Dash (Space)</button>
-              <button id="startGameBtn" onclick="startChaosGame()" class="glossy-btn glossy-btn-green py-1 px-3">▶ Start / Restart</button>
+              <button type="button" onclick="triggerDash()" class="glossy-btn glossy-btn-gold py-1 px-2.5" title="Press SPACE for Speed Dash!">⚡ Dash (Space)</button>
+              <button type="button" id="startGameBtn" onclick="startChaosGame()" class="glossy-btn glossy-btn-green py-1 px-3">▶ Start / Restart</button>
             </div>
           </div>
 
-          <!-- Responsive Game Canvas -->
           <div class="relative w-full">
             <canvas id="chaosCanvas"></canvas>
 
-            <!-- Start / Game Over Overlay -->
             <div id="gameOverlay" class="absolute inset-0 bg-slate-950/82 rounded-md flex flex-col items-center justify-center p-4 text-center text-white">
               <div class="bg-gradient-to-b from-blue-900/95 to-slate-900/95 border-2 border-sky-400 rounded-xl p-4 sm:p-6 max-w-md shadow-2xl space-y-3">
                 <h2 id="overlayTitle" class="text-xl sm:text-2xl font-extrabold text-yellow-300 drop-shadow">
@@ -782,14 +730,13 @@
                   🎮 <strong>PC:</strong> A/D or ◀/▶ (or move Mouse) + <strong>SPACE</strong> to Dash<br/>
                   📱 <strong>Mobile:</strong> Drag your finger across the arena
                 </div>
-                <button onclick="startChaosGame()" class="glossy-btn glossy-btn-green text-sm sm:text-base px-6 py-2.5 w-full">
+                <button type="button" onclick="startChaosGame()" class="glossy-btn glossy-btn-green text-sm sm:text-base px-6 py-2.5 w-full">
                   🚀 SURVIVE THE CHAOS!
                 </button>
               </div>
             </div>
           </div>
 
-          <!-- Chaos Leaderboard -->
           <div class="bg-blue-50 border border-blue-300 rounded-lg p-3 text-xs">
             <div class="font-bold text-blue-950 mb-2">🏆 Builder'sCore Chaos Survivors (Top Records):</div>
             <div id="leaderboardList" class="grid grid-cols-1 sm:grid-cols-3 gap-2"></div>
@@ -802,12 +749,12 @@
     <div id="section-shop" class="hidden space-y-3">
       <div class="vista-window">
         <div class="vista-titlebar">
-          <span>👑 Builder'sCore Catalog — Spend BloxBux on Classic Hats & View Achievements</span>
+          <span>👑 Builder'sCore Catalog — Spend BloxBux on Classic Hats &amp; View Achievements</span>
           <span class="text-yellow-300 font-bold">Balance: <span id="shopBloxBux">100</span> 🟨</span>
         </div>
         <div class="p-4 space-y-4 text-xs">
           <div>
-            <h3 class="font-bold text-sm text-blue-950 mb-2">🎩 Classic 2007 Hat Shop (Equips on your Forum Avatar & In-Game Character!)</h3>
+            <h3 class="font-bold text-sm text-blue-950 mb-2">🎩 Classic 2007 Hat Shop (Equips on your Forum Avatar &amp; In-Game Character!)</h3>
             <div id="hatShopGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3"></div>
           </div>
 
@@ -823,14 +770,14 @@
     <div id="section-socials" class="hidden space-y-3">
       <div class="vista-window">
         <div class="vista-titlebar">
-          <span>🌐 Official Socials & Community Hubs — Connect with Builder'sCore.Com</span>
+          <span>🌐 Official Socials &amp; Community Hubs — Connect with Builder'sCore.Com</span>
         </div>
         <div class="p-4 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
           <a href="https://www.youtube.com/@Danya_73-67" target="_blank" rel="noopener noreferrer" onclick="sfx.click()" class="p-4 rounded-lg bg-gradient-to-b from-white to-red-50 border-2 border-red-300 hover:border-red-500 shadow flex items-center gap-3 transition">
             <div class="w-12 h-12 rounded-lg bg-red-600 text-white flex items-center justify-center text-xl font-bold shadow shrink-0">▶</div>
             <div>
               <div class="font-bold text-red-700 text-base">YouTube Channel</div>
-              <div class="text-slate-700">@Danya_73-67 — Devlogs, Chaos Gameplay & Updates</div>
+              <div class="text-slate-700">@Danya_73-67 — Devlogs, Chaos Gameplay &amp; Updates</div>
             </div>
           </a>
 
@@ -838,7 +785,7 @@
             <div class="w-12 h-12 rounded-lg bg-slate-900 text-white flex items-center justify-center text-xl font-bold shadow shrink-0">𝕏</div>
             <div>
               <div class="font-bold text-slate-900 text-base">X (Twitter)</div>
-              <div class="text-slate-700">@Honch4RuK — Team News, Sneak Peeks & Dev Thoughts</div>
+              <div class="text-slate-700">@Honch4RuK — Team News, Sneak Peeks &amp; Dev Thoughts</div>
             </div>
           </a>
 
@@ -846,7 +793,7 @@
             <div class="w-12 h-12 rounded-lg bg-purple-700 text-white flex items-center justify-center text-xl font-bold shadow shrink-0">📺</div>
             <div>
               <div class="font-bold text-purple-800 text-base">Twitch Livestreams</div>
-              <div class="text-slate-700">danya_12344223 — Live Coding & Chaos Sessions</div>
+              <div class="text-slate-700">danya_12344223 — Live Coding &amp; Chaos Sessions</div>
             </div>
           </a>
 
@@ -854,18 +801,17 @@
             <div class="w-12 h-12 rounded-lg bg-indigo-600 text-white flex items-center justify-center text-xl font-bold shadow shrink-0">💬</div>
             <div>
               <div class="font-bold text-indigo-800 text-base">Discord Server</div>
-              <div class="text-slate-700">discord.gg/vqhyGVtna — Hangout, Playtests & Community</div>
+              <div class="text-slate-700">discord.gg/vqhyGVtna — Hangout, Playtests &amp; Community</div>
             </div>
           </a>
         </div>
       </div>
     </div>
 
-    <!-- 2000s RETRO FOOTER -->
     <div class="vista-window">
       <div class="p-3 bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-sky-200 text-[11px] flex flex-col sm:flex-row items-center justify-between gap-2 text-center">
         <div>
-          © 2007–2026 <strong>Builder'sCore.Com</strong> | Inspired by Classic Roblox & John Shedletsky (Telamon).
+          © 2007–2026 <strong>Builder'sCore.Com</strong> | Inspired by Classic Roblox &amp; John Shedletsky (Telamon).
         </div>
         <div class="flex flex-wrap items-center justify-center gap-2">
           <span class="px-2 py-0.5 bg-blue-900 border border-sky-500 rounded text-white">Best viewed in 1024×768</span>
@@ -876,12 +822,12 @@
 
   </div>
 
-  <!-- ==================== FLOATING NOOB HELPER BUDDY (2000s CLIPPY STYLE) ==================== -->
+  <!-- ==================== FLOATING NOOB HELPER BUDDY ==================== -->
   <div id="noobHelperWidget" class="fixed bottom-3 left-3 z-40 max-w-[230px] hidden sm:block">
     <div class="vista-window shadow-xl">
       <div class="vista-titlebar py-1 px-2 text-[10px]">
         <span>🤖 NoobHelper.exe</span>
-        <button onclick="document.getElementById('noobHelperWidget').style.display='none'" class="vista-win-btn close w-4 h-3.5 text-[9px] leading-3">×</button>
+        <button type="button" onclick="document.getElementById('noobHelperWidget').style.display='none'" class="vista-win-btn close w-4 h-3.5 text-[9px] leading-3">×</button>
       </div>
       <div class="p-2 bg-yellow-50 flex items-center gap-2 cursor-pointer" onclick="cycleHelperTip()" title="Click me for another 2007 tip!">
         <div class="noob-buddy shrink-0 w-9 h-9 rounded bg-yellow-300 border-2 border-amber-600 flex flex-col items-center justify-center shadow">
@@ -900,29 +846,54 @@
     <div class="vista-window w-full max-w-lg shadow-2xl">
       <div class="vista-titlebar">
         <span>📬 Builder'sCore Mail — Player Notification Inbox</span>
-        <button onclick="closeInboxModal()" class="vista-win-btn close">×</button>
+        <button type="button" onclick="closeInboxModal()" class="vista-win-btn close">×</button>
       </div>
       <div class="p-3 bg-blue-50 border-b border-blue-300 flex flex-wrap items-center justify-between gap-2 text-xs">
         <span>Built-in Synth Jingle: <strong>"You've Got Mail!"</strong></span>
         <div class="flex gap-1.5">
-          <button onclick="triggerTestNotification()" class="glossy-btn glossy-btn-green py-1 px-2.5">🔔 Play Mail Jingle</button>
+          <button type="button" onclick="triggerTestNotification()" class="glossy-btn glossy-btn-green py-1 px-2.5">🔔 Play Mail Jingle</button>
           <a href="https://www.myinstants.com/en/instant/youve-got-mail/?utm_source=copy&utm_medium=share" target="_blank" rel="noopener noreferrer" class="glossy-btn py-1 px-2.5">🔗 Original Ref</a>
         </div>
       </div>
       <div id="inboxList" class="p-3 max-h-80 overflow-y-auto space-y-2 text-xs bg-white"></div>
       <div class="p-2.5 bg-slate-100 border-t border-slate-300 flex justify-between items-center text-xs">
-        <button onclick="markAllRead()" class="glossy-btn">✓ Mark All Read</button>
-        <button onclick="closeInboxModal()" class="glossy-btn glossy-btn-red">Close</button>
+        <button type="button" onclick="markAllRead()" class="glossy-btn">✓ Mark All Read</button>
+        <button type="button" onclick="closeInboxModal()" class="glossy-btn glossy-btn-red">Close</button>
       </div>
     </div>
   </div>
 
-  <!-- Floating Toast Container for Mail Popups -->
   <div id="toastContainer" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
 
   <script>
     // =========================================================================
-    // 1. CUSTOM BUILT-IN WEB AUDIO API RETRO SYNTH ENGINE (100% RELIABLE!)
+    // 0. SAFE STORAGE WRAPPER (NEVER THROWS IN RESTRICTED BROWSER CONTEXTS)
+    // =========================================================================
+    const memoryStorage = new Map();
+    function safeGetStorage(key) {
+      try {
+        return window.localStorage.getItem(key);
+      } catch (e) {
+        return memoryStorage.has(key) ? memoryStorage.get(key) : null;
+      }
+    }
+    function safeSetStorage(key, value) {
+      try {
+        window.localStorage.setItem(key, value);
+      } catch (e) {
+        memoryStorage.set(key, value);
+      }
+    }
+    function safeRemoveStorage(key) {
+      try {
+        window.localStorage.removeItem(key);
+      } catch (e) {
+        memoryStorage.delete(key);
+      }
+    }
+
+    // =========================================================================
+    // 1. CUSTOM BUILT-IN WEB AUDIO API RETRO SYNTH ENGINE
     // =========================================================================
     class RetroSoundEngine {
       constructor() {
@@ -938,11 +909,10 @@
           }
         }
         if (this.ctx && this.ctx.state === 'suspended') {
-          this.ctx.resume();
+          this.ctx.resume().catch(() => {});
         }
       }
 
-      // Signature 2000s "You've Got Mail!" Dual-Chime + Chord Jingle
       gotMail() {
         if (this.muted) return;
         this.ensureContext();
@@ -974,7 +944,6 @@
         });
       }
 
-      // Crisp Windows Vista Button Click
       click() {
         if (this.muted) return;
         this.ensureContext();
@@ -996,7 +965,6 @@
         osc.stop(now + 0.05);
       }
 
-      // BloxBux / Golden Core Collect Chime
       chime() {
         if (this.muted) return;
         this.ensureContext();
@@ -1017,7 +985,6 @@
         });
       }
 
-      // Retro Dash Whoosh
       dash() {
         if (this.muted) return;
         this.ensureContext();
@@ -1037,7 +1004,6 @@
         osc.stop(now + 0.15);
       }
 
-      // Classic Retro "OOF!" / Hit Sound
       oof() {
         if (this.muted) return;
         this.ensureContext();
@@ -1075,33 +1041,40 @@
     }
 
     // =========================================================================
-    // 2. PORTAL STATE & LOCALSTORAGE
+    // 2. PORTAL STATE
     // =========================================================================
     const KEYS = {
-      USER: 'bc_en_user_v2',
-      POSTS: 'bc_en_posts_v2',
-      MAIL: 'bc_en_mail_v2',
-      HIGHSCORE: 'bc_en_highscore_v2',
-      LEADERBOARD: 'bc_en_leaderboard_v2',
-      BUX: 'bc_en_bloxbux_v2',
-      HATS: 'bc_en_owned_hats_v2',
-      EQUIPPED: 'bc_en_equipped_hat_v2',
-      ACHIEVEMENTS: 'bc_en_achievements_v2',
-      SHOUTS: 'bc_en_shouts_v2'
+      USER: 'bc_en_user_v3',
+      POSTS: 'bc_en_posts_v3',
+      MAIL: 'bc_en_mail_v3',
+      HIGHSCORE: 'bc_en_highscore_v3',
+      LEADERBOARD: 'bc_en_leaderboard_v3',
+      BUX: 'bc_en_bloxbux_v3',
+      HATS: 'bc_en_owned_hats_v3',
+      EQUIPPED: 'bc_en_equipped_hat_v3',
+      ACHIEVEMENTS: 'bc_en_achievements_v3',
+      SHOUTS: 'bc_en_shouts_v3'
     };
 
-    let currentUser = localStorage.getItem(KEYS.USER) || '';
-    let bloxBux = parseInt(localStorage.getItem(KEYS.BUX) || '100', 10);
-    let ownedHats = JSON.parse(localStorage.getItem(KEYS.HATS) || '["none"]');
-    let equippedHat = localStorage.getItem(KEYS.EQUIPPED) || 'none';
-    let unlockedAchievements = JSON.parse(localStorage.getItem(KEYS.ACHIEVEMENTS) || '[]');
+    function safeJsonParse(raw, fallback) {
+      if (!raw) return fallback;
+      try {
+        return JSON.parse(raw);
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    let currentUser = safeGetStorage(KEYS.USER) || '';
+    let bloxBux = parseInt(safeGetStorage(KEYS.BUX) || '100', 10) || 100;
+    let ownedHats = safeJsonParse(safeGetStorage(KEYS.HATS), ['none']);
+    let equippedHat = safeGetStorage(KEYS.EQUIPPED) || 'none';
+    let unlockedAchievements = safeJsonParse(safeGetStorage(KEYS.ACHIEVEMENTS), []);
     let attachedMedia = null;
-    let isSubmittingForumPost = false;
-    let lastForumSubmitTime = 0;
 
     const HATS_CATALOG = [
       { id: 'none', name: 'Classic Yellow Head', price: 0, icon: '🙂', desc: 'Pure 2007 Noob energy.' },
-      { id: 'hardhat', name: 'Builders Hard Hat', price: 50, icon: '👷', desc: 'Official Builder'sCore safety gear!' },
+      { id: 'hardhat', name: 'Builders Hard Hat', price: 50, icon: '👷', desc: "Official Builder'sCore safety gear!" },
       { id: 'telamon', name: 'Telamon Golden Hair', price: 120, icon: '👱', desc: 'Inspired by John Shedletsky himself!' },
       { id: 'domino', name: 'Domino Crown', price: 250, icon: '👑', desc: 'Ultra-rare 2007 legend crown!' }
     ];
@@ -1110,7 +1083,7 @@
       { id: 'first_login', title: 'New Bloxxer in Town', desc: 'Register a nickname without email', reward: 25 },
       { id: 'forum_poster', title: '2007 Forum Regular', desc: 'Publish a message on the Community Forum', reward: 30 },
       { id: 'chaos_survivor', title: 'Chaos Dodger', desc: 'Survive 15+ seconds in Chaos Dodge!', reward: 50 },
-      { id: 'logo_clicker', title: 'Secret Core Finder', desc: 'Click the Builder'sCore.Com logo Easter egg', reward: 20 }
+      { id: 'logo_clicker', title: 'Secret Core Finder', desc: "Click the Builder'sCore.Com logo Easter egg", reward: 20 }
     ];
 
     const defaultPosts = [
@@ -1122,11 +1095,18 @@
         avatarColor: '#d92626',
         time: 'Today, 12:05 PM',
         likes: 14,
-        text: 'Welcome to Builder'sCore.Com!! :D Sign in at the top with just your Nickname (no email needed), drop your favorite GIFs or game clips below, and try to beat my record in Chaos Dodge! 🔥🧱',
+        text: "Welcome to Builder'sCore.Com!! :D Sign in at the top with just your Nickname (no email needed), chat in replies below, drop GIFs or game clips, and beat my Chaos Dodge record! 🔥🧱",
         media: {
           type: 'image',
           url: 'https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif'
-        }
+        },
+        replies: [
+          {
+            author: 'TelamonFan2007',
+            text: 'Count me in!! Already testing the forum replies :D',
+            time: '12:08 PM'
+          }
+        ]
       },
       {
         id: 2,
@@ -1137,7 +1117,8 @@
         time: 'Today, 12:22 PM',
         likes: 9,
         text: 'Whoa, this Vista Aero glass + 2007 Roblox studs aesthetic is pure nostalgia!! Huge respect for honoring John Shedletsky (Telamon) — SFOTH IV forever!! ⚔️XD',
-        media: null
+        media: null,
+        replies: []
       },
       {
         id: 3,
@@ -1148,7 +1129,8 @@
         time: 'Today, 01:10 PM',
         likes: 6,
         text: 'Survived 28.4 seconds on Wave 4 in Chaos Dodge! Once the spinning Linked Swords and lasers start dropping together it gets insane O_o',
-        media: null
+        media: null,
+        replies: []
       }
     ];
 
@@ -1156,28 +1138,34 @@
       {
         id: 101,
         from: 'Admin_Danya (Founder)',
-        subject: 'Welcome to Builder'sCore.Com!',
-        body: 'Hey Builder! Glad you joined our 2000s retro portal. Enter your Nickname at the top, earn BloxBux, and test your reflexes in Chaos Dodge!',
+        subject: "Welcome to Builder'sCore.Com!",
+        body: "Hey Builder! Glad you joined our 2000s retro portal. Enter your Nickname at the top, earn BloxBux, chat in the forum, and test your reflexes in Chaos Dodge!",
         time: 'Just now',
         read: false
       }
     ];
 
     const defaultShouts = [
-      { user: 'Danya_73', msg: 'Welcome to Builder'sCore.Com! Drop a shoutout! :D' },
+      { user: 'Danya_73', msg: "Welcome to Builder'sCore.Com! Drop a shoutout! :D" },
       { user: 'TelamonFan2007', msg: 'SFOTH 1v1 anyone?? XD' },
       { user: 'VistaUser07', msg: 'Windows Vista Aero glass looks SO clean!!' }
     ];
 
-    let forumPosts = JSON.parse(localStorage.getItem(KEYS.POSTS)) || defaultPosts;
-    let inboxMessages = JSON.parse(localStorage.getItem(KEYS.MAIL)) || defaultMail;
-    let shouts = JSON.parse(localStorage.getItem(KEYS.SHOUTS)) || defaultShouts;
-    let highScore = parseFloat(localStorage.getItem(KEYS.HIGHSCORE)) || 0;
-    let leaderboard = JSON.parse(localStorage.getItem(KEYS.LEADERBOARD)) || [
+    let forumPosts = safeJsonParse(safeGetStorage(KEYS.POSTS), defaultPosts);
+    if (!Array.isArray(forumPosts) || forumPosts.length === 0) forumPosts = defaultPosts;
+
+    let inboxMessages = safeJsonParse(safeGetStorage(KEYS.MAIL), defaultMail);
+    if (!Array.isArray(inboxMessages)) inboxMessages = defaultMail;
+
+    let shouts = safeJsonParse(safeGetStorage(KEYS.SHOUTS), defaultShouts);
+    if (!Array.isArray(shouts)) shouts = defaultShouts;
+
+    let highScore = parseFloat(safeGetStorage(KEYS.HIGHSCORE) || '0') || 0;
+    let leaderboard = safeJsonParse(safeGetStorage(KEYS.LEADERBOARD), [
       { name: 'Danya_73', score: 34.5 },
       { name: 'BrickMaster_Dev', score: 28.4 },
       { name: 'TelamonFan2007', score: 19.2 }
-    ];
+    ]);
 
     // =========================================================================
     // 3. NOTIFICATIONS & "YOU'VE GOT MAIL!" SYSTEM
@@ -1192,7 +1180,7 @@
         read: false
       };
       inboxMessages.unshift(mailItem);
-      localStorage.setItem(KEYS.MAIL, JSON.stringify(inboxMessages));
+      safeSetStorage(KEYS.MAIL, JSON.stringify(inboxMessages));
       updateInboxUI();
 
       if (!silent) {
@@ -1228,9 +1216,9 @@
     function triggerTestNotification() {
       const nick = currentUser || 'Builder';
       pushMailNotification(
-        'Builder'sCore Mailer',
+        "Builder'sCore Mailer",
         `Hey ${nick}! You've Got Mail!`,
-        'Our built-in Web Audio synthesizer just played the classic 2000s "You've Got Mail!" jingle!'
+        'Our built-in Web Audio synthesizer just played the classic 2000s "You\'ve Got Mail!" jingle!'
       );
     }
 
@@ -1274,12 +1262,12 @@
     function markAllRead() {
       sfx.click();
       inboxMessages = inboxMessages.map(m => ({ ...m, read: true }));
-      localStorage.setItem(KEYS.MAIL, JSON.stringify(inboxMessages));
+      safeSetStorage(KEYS.MAIL, JSON.stringify(inboxMessages));
       updateInboxUI();
     }
 
     // =========================================================================
-    // 4. INSTANT NICKNAME LOGIN (NO EMAIL REQUIRED)
+    // 4. INSTANT NICKNAME LOGIN
     // =========================================================================
     function renderAuthBar() {
       const authArea = document.getElementById('authArea');
@@ -1291,7 +1279,7 @@
             <span class="px-2 py-1 bg-green-100 border border-green-400 rounded text-green-900 font-bold">
               🟢 Logged in as: <span class="text-blue-900 underline">${escapeHtml(currentUser)}</span>
             </span>
-            <button onclick="logoutUser()" class="glossy-btn py-1 px-2.5 text-[11px]">Switch Nick</button>
+            <button type="button" onclick="logoutUser()" class="glossy-btn py-1 px-2.5 text-[11px]">Switch Nick</button>
           </div>
         `;
         if (forumPostingAs) forumPostingAs.textContent = `Posting as: ${currentUser}`;
@@ -1314,12 +1302,13 @@
       if (!nick) return;
 
       currentUser = nick;
-      localStorage.setItem(KEYS.USER, currentUser);
+      safeSetStorage(KEYS.USER, currentUser);
       renderAuthBar();
+      renderForumPosts();
       unlockAchievement('first_login');
 
       pushMailNotification(
-        'Builder'sCore Admin',
+        "Builder'sCore Admin",
         `Welcome to the team, ${currentUser}!`,
         `Your nickname "${currentUser}" is active immediately—zero emails or passwords required. Jump into the Forum or play Chaos Dodge!`
       );
@@ -1328,8 +1317,9 @@
     function logoutUser() {
       sfx.click();
       currentUser = '';
-      localStorage.removeItem(KEYS.USER);
+      safeRemoveStorage(KEYS.USER);
       renderAuthBar();
+      renderForumPosts();
     }
 
     // =========================================================================
@@ -1337,7 +1327,7 @@
     // =========================================================================
     function addBloxBux(amount) {
       bloxBux += amount;
-      localStorage.setItem(KEYS.BUX, bloxBux.toString());
+      safeSetStorage(KEYS.BUX, bloxBux.toString());
       updateEconomyUI();
     }
 
@@ -1359,11 +1349,11 @@
           let actionBtn = '';
 
           if (isEquipped) {
-            actionBtn = `<button disabled class="glossy-btn w-full opacity-75">✓ Equipped</button>`;
+            actionBtn = `<button type="button" disabled class="glossy-btn w-full opacity-75">✓ Equipped</button>`;
           } else if (isOwned) {
-            actionBtn = `<button onclick="equipHat('${hat.id}')" class="glossy-btn glossy-btn-green w-full">Equip Hat</button>`;
+            actionBtn = `<button type="button" onclick="equipHat('${hat.id}')" class="glossy-btn glossy-btn-green w-full">Equip Hat</button>`;
           } else {
-            actionBtn = `<button onclick="buyHat('${hat.id}')" class="glossy-btn glossy-btn-gold w-full">Buy (${hat.price} 🟨)</button>`;
+            actionBtn = `<button type="button" onclick="buyHat('${hat.id}')" class="glossy-btn glossy-btn-gold w-full">Buy (${hat.price} 🟨)</button>`;
           }
 
           return `
@@ -1409,9 +1399,9 @@
       bloxBux -= hat.price;
       ownedHats.push(hatId);
       equippedHat = hatId;
-      localStorage.setItem(KEYS.BUX, bloxBux.toString());
-      localStorage.setItem(KEYS.HATS, JSON.stringify(ownedHats));
-      localStorage.setItem(KEYS.EQUIPPED, equippedHat);
+      safeSetStorage(KEYS.BUX, bloxBux.toString());
+      safeSetStorage(KEYS.HATS, JSON.stringify(ownedHats));
+      safeSetStorage(KEYS.EQUIPPED, equippedHat);
       sfx.chime();
       updateEconomyUI();
       renderShopAndAchievements();
@@ -1421,7 +1411,7 @@
     function equipHat(hatId) {
       sfx.click();
       equippedHat = hatId;
-      localStorage.setItem(KEYS.EQUIPPED, equippedHat);
+      safeSetStorage(KEYS.EQUIPPED, equippedHat);
       updateEconomyUI();
       renderShopAndAchievements();
       renderForumPosts();
@@ -1433,7 +1423,7 @@
       if (!ach) return;
 
       unlockedAchievements.push(achId);
-      localStorage.setItem(KEYS.ACHIEVEMENTS, JSON.stringify(unlockedAchievements));
+      safeSetStorage(KEYS.ACHIEVEMENTS, JSON.stringify(unlockedAchievements));
       addBloxBux(ach.reward);
       renderShopAndAchievements();
 
@@ -1464,7 +1454,7 @@
       const user = currentUser || 'GuestBuilder';
       shouts.push({ user, msg });
       if (shouts.length > 25) shouts.shift();
-      localStorage.setItem(KEYS.SHOUTS, JSON.stringify(shouts));
+      safeSetStorage(KEYS.SHOUTS, JSON.stringify(shouts));
       input.value = '';
       sfx.chime();
       addBloxBux(5);
@@ -1495,11 +1485,11 @@
     }
 
     const helperTips = [
-      'Click "Test Mail Chime!" at the top to hear our custom 2000s "You've Got Mail!" synth!',
+      'Click "Test Mail Chime!" at the top to hear our custom 2000s "You\'ve Got Mail!" synth!',
       'Press SPACEBAR during Chaos Dodge! to trigger a high-speed invulnerable Dash!',
       'John Shedletsky (Telamon) created Sword Fights on the Heights in classic Roblox!',
       'Try switching themes at the top-right: Windows Vista, 2007 Brick Red, or Matrix Green!',
-      'Click the Builder'sCore.Com brick logo in the header for a secret BloxBux bonus!'
+      "Click the Builder'sCore.Com brick logo in the header for a secret BloxBux bonus!"
     ];
     let tipIndex = 0;
     function cycleHelperTip() {
@@ -1509,12 +1499,18 @@
     }
 
     // =========================================================================
-    // 7. COMMUNITY FORUM (EMOTICONS, GIFS, PHOTOS, VIDEOS & LIKES)
+    // 7. COMMUNITY FORUM (THREADS, LIVE REPLIES, EMOTICONS, MEDIA & LIKES)
     // =========================================================================
     function getHatBadgeHtml(hatId) {
       const hat = HATS_CATALOG.find(h => h.id === hatId);
       if (!hat || hat.id === 'none') return '';
       return `<span title="${escapeHtml(hat.name)}" class="text-sm">${hat.icon}</span>`;
+    }
+
+    function isSafeMediaUrl(url) {
+      if (!url || typeof url !== 'string') return false;
+      const trimmed = url.trim();
+      return /^https?:\/\//i.test(trimmed) || /^data:(image|video)\//i.test(trimmed);
     }
 
     function renderForumPosts() {
@@ -1526,7 +1522,7 @@
         const rowClass = idx % 2 === 0 ? 'forum-row-even' : 'forum-row-odd';
         let mediaHtml = '';
 
-        if (post.media && post.media.url) {
+        if (post.media && isSafeMediaUrl(post.media.url)) {
           if (post.media.type === 'video') {
             mediaHtml = `
               <div class="mt-2.5 max-w-md">
@@ -1542,14 +1538,25 @@
           }
         }
 
+        const replies = Array.isArray(post.replies) ? post.replies : [];
+        const repliesHtml = replies.map(r => `
+          <div class="p-2 rounded bg-white/90 border border-blue-200 text-xs">
+            <div class="flex items-center justify-between gap-2 text-[11px]">
+              <strong class="text-blue-950">${escapeHtml(r.author)}</strong>
+              <span class="text-slate-400">${escapeHtml(r.time || '')}</span>
+            </div>
+            <div class="text-slate-800 mt-0.5 whitespace-pre-wrap">${escapeHtml(r.text)}</div>
+          </div>
+        `).join('');
+
         const displayHat = (currentUser && post.author === currentUser) ? equippedHat : (post.hat || 'none');
 
         return `
           <tr class="${rowClass}">
             <td class="w-36 sm:w-48 bg-blue-100/65">
               <div class="flex flex-col items-center text-center gap-1.5">
-                <div class="relative w-12 h-12 rounded-md border-2 border-white shadow flex items-center justify-center text-white font-extrabold text-lg" style="background:${post.avatarColor || '#1b65b8'}">
-                  ${escapeHtml(post.author.charAt(0).toUpperCase())}
+                <div class="relative w-12 h-12 rounded-md border-2 border-white shadow flex items-center justify-center text-white font-extrabold text-lg" style="background:${escapeHtml(post.avatarColor || '#1b65b8')}">
+                  ${escapeHtml((post.author || 'B').charAt(0).toUpperCase())}
                   <span class="absolute -top-2.5 -right-2">${getHatBadgeHtml(displayHat)}</span>
                 </div>
                 <div class="font-bold text-blue-950 break-all">${escapeHtml(post.author)}</div>
@@ -1561,14 +1568,24 @@
             <td>
               <div class="flex items-center justify-between border-b border-blue-200 pb-1 mb-2 text-[11px] text-slate-500">
                 <span>🕒 Posted: ${escapeHtml(post.time)}</span>
-                <span>Post #${escapeHtml(String(post.id))}</span>
+                <span>Post #${escapeHtml(post.id)}</span>
               </div>
               <div class="text-xs sm:text-sm text-slate-900 whitespace-pre-wrap leading-relaxed">${escapeHtml(post.text)}</div>
               ${mediaHtml}
-              <div class="mt-3 pt-2 border-t border-blue-200/70 flex items-center gap-2">
-                <button onclick="likeForumPost('${escapeHtml(String(post.id))}')" class="glossy-btn py-0.5 px-2.5 text-[11px]">
+
+              <div class="mt-3 pt-2 border-t border-blue-200/70 flex flex-wrap items-center gap-2">
+                <button type="button" onclick="likeForumPost(${post.id})" class="glossy-btn py-0.5 px-2.5 text-[11px]">
                   🧱 Blox +1 (<strong>${post.likes || 0}</strong>)
                 </button>
+                <span class="text-[11px] text-slate-600">💬 Replies: <strong>${replies.length}</strong></span>
+              </div>
+
+              <div class="mt-2.5 pl-2.5 border-l-2 border-blue-400 space-y-1.5">
+                ${repliesHtml}
+                <form onsubmit="submitForumReply(event, ${post.id})" class="flex gap-1.5 pt-1">
+                  <input id="replyInput-${post.id}" type="text" maxlength="240" class="retro-input flex-1 py-1 px-2 text-xs" placeholder="Write a reply to ${escapeHtml(post.author)}..." />
+                  <button type="submit" class="glossy-btn py-1 px-2.5 text-[11px]">Reply (+5 🟨)</button>
+                </form>
               </div>
             </td>
           </tr>
@@ -1576,12 +1593,37 @@
       }).join('');
     }
 
+    function submitForumReply(e, postId) {
+      e.preventDefault();
+      const input = document.getElementById(`replyInput-${postId}`);
+      if (!input) return;
+      const text = input.value.trim();
+      if (!text) return;
+
+      const author = currentUser || 'GuestBuilder';
+      const post = forumPosts.find(p => p.id === postId);
+      if (!post) return;
+
+      if (!Array.isArray(post.replies)) post.replies = [];
+      post.replies.push({
+        author,
+        text,
+        time: new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' })
+      });
+
+      input.value = '';
+      safeSetStorage(KEYS.POSTS, JSON.stringify(forumPosts));
+      sfx.chime();
+      addBloxBux(5);
+      renderForumPosts();
+    }
+
     function likeForumPost(postId) {
       sfx.chime();
-      const post = forumPosts.find(p => String(p.id) === String(postId));
+      const post = forumPosts.find(p => p.id === postId);
       if (post) {
         post.likes = (post.likes || 0) + 1;
-        localStorage.setItem(KEYS.POSTS, JSON.stringify(forumPosts));
+        safeSetStorage(KEYS.POSTS, JSON.stringify(forumPosts));
         renderForumPosts();
       }
     }
@@ -1603,6 +1645,10 @@
     function previewMediaUrl() {
       const url = document.getElementById('mediaUrlInput').value.trim();
       if (!url) {
+        clearAttachedMedia();
+        return;
+      }
+      if (!isSafeMediaUrl(url)) {
         clearAttachedMedia();
         return;
       }
@@ -1634,9 +1680,9 @@
       box.classList.remove('hidden');
 
       if (media.type === 'video') {
-        content.innerHTML = `<video src="${media.url}" controls class="max-h-44 rounded"></video>`;
+        content.innerHTML = `<video src="${escapeHtml(media.url)}" controls class="max-h-44 rounded"></video>`;
       } else {
-        content.innerHTML = `<img src="${media.url}" alt="${escapeHtml(caption)}" class="max-h-44 rounded object-contain" />`;
+        content.innerHTML = `<img src="${escapeHtml(media.url)}" alt="${escapeHtml(caption)}" class="max-h-44 rounded object-contain" />`;
       }
     }
 
@@ -1648,25 +1694,15 @@
       document.getElementById('mediaPreviewContent').innerHTML = '';
     }
 
-    async function submitForumPost() {
+    function submitForumPost() {
       const errEl = document.getElementById('forumErrorMsg');
-      const submitBtn = document.getElementById('forumSubmitBtn');
       errEl.textContent = '';
-
-      if (isSubmittingForumPost) return;
 
       if (!currentUser) {
         sfx.oof();
         errEl.textContent = '⚠️ Please enter your Nickname in the top bar first (no email needed)!';
         const nickInput = document.getElementById('nickInput');
         if (nickInput) nickInput.focus();
-        return;
-      }
-
-      const now = Date.now();
-      if (now - lastForumSubmitTime < 2500) {
-        sfx.oof();
-        errEl.textContent = '⚠️ Slow down! Wait 2–3 seconds before posting again.';
         return;
       }
 
@@ -1677,48 +1713,41 @@
         return;
       }
 
-      const cleanAuthor = currentUser.trim().slice(0, 32);
-      const cleanText = (text || '(Media Attachment)').slice(0, 1000);
-      const mediaUrlToSave = attachedMedia && attachedMedia.url ? attachedMedia.url.slice(0, 2000) : null;
+      const colors = ['#d92626', '#0055bf', '#1e8e3e', '#9333ea', '#d97706'];
+      const nextId = forumPosts.reduce((max, p) => Math.max(max, Number(p.id) || 0), 0) + 1;
+      const newPost = {
+        id: nextId,
+        author: currentUser,
+        role: currentUser.toLowerCase().includes('danya') ? 'Creator' : 'Builder',
+        hat: equippedHat,
+        avatarColor: colors[currentUser.length % colors.length],
+        time: 'Just now, ' + new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
+        likes: 1,
+        text: text || '(Media Attachment)',
+        media: attachedMedia,
+        replies: []
+      };
 
-      isSubmittingForumPost = true;
-      lastForumSubmitTime = now;
-      if (submitBtn) submitBtn.disabled = true;
+      forumPosts.push(newPost);
+      safeSetStorage(KEYS.POSTS, JSON.stringify(forumPosts));
 
-      try {
-        const dbResult = await sendForumPostToSupabase(cleanAuthor, cleanText, mediaUrlToSave);
-        if (dbResult.error) {
-          sfx.oof();
-          errEl.textContent = '⚠️ Could not save post to Supabase: ' + dbResult.error;
-          return;
-        }
+      document.getElementById('forumText').value = '';
+      clearAttachedMedia();
+      addBloxBux(15);
+      renderForumPosts();
+      unlockAchievement('forum_poster');
 
-        if (dbResult.insertedRow) {
-          const mapped = mapDbRowToPost(dbResult.insertedRow);
-          if (!forumPosts.some(p => String(p.id) === String(mapped.id))) {
-            forumPosts.push(mapped);
-            renderForumPosts();
-          }
-        }
-
-        document.getElementById('forumText').value = '';
-        clearAttachedMedia();
-        addBloxBux(15);
-        unlockAchievement('forum_poster');
-
+      setTimeout(() => {
         pushMailNotification(
-          'Builder'sCore Forum',
-          `Your post is live, ${cleanAuthor}! (+15 BloxBux)`,
-          'Your message was published to the live community forum!'
+          "Builder'sCore Forum",
+          `Your post is live, ${currentUser}! (+15 BloxBux)`,
+          'Community members can now view, reply, and Blox +1 your new forum message!'
         );
-      } finally {
-        isSubmittingForumPost = false;
-        if (submitBtn) submitBtn.disabled = false;
-      }
+      }, 650);
     }
 
     // =========================================================================
-    // 8. MINI-GAME: CHAOS DODGE! (ENHANCED WITH SWORDS, DASH & SYNTH SFX)
+    // 8. MINI-GAME: CHAOS DODGE!
     // =========================================================================
     const canvas = document.getElementById('chaosCanvas');
     const ctx = canvas.getContext('2d');
@@ -2083,13 +2112,13 @@
       if (finalTime > highScore) {
         highScore = finalTime;
         isNewRecord = true;
-        localStorage.setItem(KEYS.HIGHSCORE, highScore.toString());
+        safeSetStorage(KEYS.HIGHSCORE, highScore.toString());
       }
 
       leaderboard.push({ name: playerName, score: finalTime });
       leaderboard.sort((a, b) => b.score - a.score);
       leaderboard = leaderboard.slice(0, 6);
-      localStorage.setItem(KEYS.LEADERBOARD, JSON.stringify(leaderboard));
+      safeSetStorage(KEYS.LEADERBOARD, JSON.stringify(leaderboard));
       updateHighScoreUI();
 
       const overlay = document.getElementById('gameOverlay');
@@ -2158,126 +2187,6 @@
       updateVistaClock();
       setInterval(updateVistaClock, 15000);
     };
-  </script>
-
-  <!-- =====================================================================
-       9. SUPABASE REALTIME FORUM INTEGRATION (BUILT-IN & VERIFIED)
-       ===================================================================== -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script>
-    (function initSupabaseForumBridge() {
-      const SUPABASE_URL = "https://kzgtxcxhcraapplctbdl.supabase.co";
-      const SUPABASE_KEY = "sb_publishable_1tSL2Joz69bURbDSXy7VCQ_ZMYiqkH7";
-      const liveStatusEl = document.getElementById("forumLiveStatus");
-      const errEl = document.getElementById("forumErrorMsg");
-
-      if (!window.supabase || typeof window.supabase.createClient !== "function") {
-        if (liveStatusEl) liveStatusEl.textContent = "● Offline SDK";
-        return;
-      }
-
-      const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-      const colors = ["#d92626", "#0055bf", "#1e8e3e", "#9333ea", "#d97706"];
-
-      window.mapDbRowToPost = function(row) {
-        let parsedMedia = null;
-        if (row.media_url) {
-          const isVideo = /\.(mp4|webm|ogg)(\?.*)?$/i.test(row.media_url) || row.media_url.startsWith("data:video/");
-          parsedMedia = { type: isVideo ? "video" : "image", url: row.media_url };
-        }
-        const authorName = row.author || "Builder";
-        return {
-          id: row.id,
-          author: authorName,
-          role: authorName.toLowerCase().includes("danya") ? "Creator" : "Builder",
-          hat: "none",
-          avatarColor: colors[authorName.length % colors.length],
-          time: row.created_at
-            ? new Date(row.created_at).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" })
-            : "Just now",
-          likes: row.likes || 0,
-          text: row.text || "",
-          media: parsedMedia
-        };
-      };
-
-      window.sendForumPostToSupabase = async function(author, text, mediaUrl = null) {
-        const { data, error } = await db
-          .from("forum_posts")
-          .insert({
-            author: author,
-            text: text,
-            media_url: mediaUrl || null
-          })
-          .select("id, author, text, media_url, likes, created_at")
-          .single();
-
-        if (error) {
-          return { error: error.message, insertedRow: null };
-        }
-        return { error: null, insertedRow: data || null };
-      };
-
-      async function loadLiveForumPosts() {
-        const { data, error } = await db
-          .from("forum_posts")
-          .select("id, author, text, media_url, likes, created_at")
-          .order("created_at", { ascending: true })
-          .limit(50);
-
-        if (error) {
-          console.error("Supabase forum load error:", error.message);
-          if (liveStatusEl) liveStatusEl.textContent = "● DB Error";
-          if (errEl && !errEl.textContent) {
-            errEl.textContent = "⚠️ Live feed issue: " + error.message;
-          }
-          return;
-        }
-
-        if (Array.isArray(data) && data.length > 0) {
-          forumPosts = data.map(window.mapDbRowToPost);
-          if (typeof renderForumPosts === "function") {
-            renderForumPosts();
-          }
-        }
-      }
-
-      function subscribeLiveForumPosts() {
-        db.channel("builderscore-live-forum-channel")
-          .on(
-            "postgres_changes",
-            { event: "INSERT", schema: "public", table: "forum_posts" },
-            (payload) => {
-              if (!payload || !payload.new) return;
-              const incoming = window.mapDbRowToPost(payload.new);
-              const alreadyExists = forumPosts.some(p => String(p.id) === String(incoming.id));
-              if (!alreadyExists) {
-                forumPosts.push(incoming);
-                if (typeof renderForumPosts === "function") {
-                  renderForumPosts();
-                }
-                if (typeof sfx !== "undefined" && sfx.gotMail) {
-                  sfx.gotMail();
-                }
-                if (typeof showMailToast === "function") {
-                  showMailToast(incoming.author, incoming.text.slice(0, 64));
-                }
-              }
-            }
-          )
-          .subscribe((status) => {
-            if (!liveStatusEl) return;
-            if (status === "SUBSCRIBED") {
-              liveStatusEl.textContent = "● Supabase Live";
-            } else if (status === "CHANNEL_ERROR" || status === "TIMED_OUT") {
-              liveStatusEl.textContent = "● Reconnecting...";
-            }
-          });
-      }
-
-      loadLiveForumPosts();
-      subscribeLiveForumPosts();
-    })();
   </script>
 </body>
 </html>
